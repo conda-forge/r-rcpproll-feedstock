@@ -3,7 +3,7 @@
 
 package:
   name: r-rcpproll
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d47c60ce5f34c33ac3ef148d65bab127033c417d24d1bb143eadbe1fad93ebd6
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
